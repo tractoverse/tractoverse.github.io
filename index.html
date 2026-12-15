@@ -106,6 +106,8 @@
     display: flex;
     flex-direction: column;
     gap: 12px;
+    position: relative;
+    cursor: pointer;
     transition: border-color 0.15s ease, transform 0.15s ease;
   }
   .card:hover { border-color: var(--grey); transform: translateY(-2px); }
@@ -114,6 +116,13 @@
   .card h3 { margin: 0; font-size: 1.25rem; color: var(--silver); }
   .card h3 a { color: var(--silver); }
   .card h3 a:hover { color: var(--blue); text-decoration: none; }
+  /* Stretched link: the whole card is one click target (opens in a new tab) */
+  .card h3 a.stretched-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .card h3 a.stretched-link { outline-offset: 2px; }
   .card p { margin: 0; color: var(--grey); font-size: 0.95rem; flex: 1; }
   .card .role {
     font-size: 0.78rem;
@@ -179,27 +188,27 @@
     </p>
     <div class="grid">
       <div class="card">
-        <div class="head"><img src="fiber.png" alt=""><div><div class="role"><span class="swatch" style="background:var(--fiber)"></span>Data structures</div><h3><a href="https://tractoverse.github.io/fiber/">fiber</a></h3></div></div>
+        <div class="head"><img src="fiber.png" alt=""><div><div class="role"><span class="swatch" style="background:var(--fiber)"></span>Data structures</div><h3><a class="stretched-link" href="https://tractoverse.github.io/fiber/" target="_blank" rel="noopener">fiber</a></h3></div></div>
         <p>The backbone: S7 classes <code>streamline</code>, <code>bundle</code>, and <code>bundle_set</code> that host tractography data across the family.</p>
       </div>
       <div class="card">
-        <div class="head"><img src="master.png" alt=""><div><div class="role"><span class="swatch" style="background:var(--master)"></span>Simulation</div><h3><a href="https://tractoverse.github.io/master/">master</a></h3></div></div>
+        <div class="head"><img src="master.png" alt=""><div><div class="role"><span class="swatch" style="background:var(--master)"></span>Simulation</div><h3><a class="stretched-link" href="https://tractoverse.github.io/master/" target="_blank" rel="noopener">master</a></h3></div></div>
         <p>Simulates streamlines, bundles and bundle sets, with microstructural parameters superimposed.</p>
       </div>
       <div class="card">
-        <div class="head"><img src="rtists.png" alt=""><div><div class="role"><span class="swatch" style="background:var(--rtists)"></span>Visualization</div><h3><a href="https://tractoverse.github.io/rtists/">rtists</a></h3></div></div>
+        <div class="head"><img src="rtists.png" alt=""><div><div class="role"><span class="swatch" style="background:var(--rtists)"></span>Visualization</div><h3><a class="stretched-link" href="https://tractoverse.github.io/rtists/" target="_blank" rel="noopener">rtists</a></h3></div></div>
         <p>Interactive 3D visualization of tractography objects in the browser.</p>
       </div>
       <div class="card">
-        <div class="head"><img src="riot.png" alt=""><div><div class="role"><span class="swatch" style="background:var(--riot)"></span>Data I/O</div><h3><a href="https://tractoverse.github.io/riot/">riot</a></h3></div></div>
+        <div class="head"><img src="riot.png" alt=""><div><div class="role"><span class="swatch" style="background:var(--riot)"></span>Data I/O</div><h3><a class="stretched-link" href="https://tractoverse.github.io/riot/" target="_blank" rel="noopener">riot</a></h3></div></div>
         <p>Reads and writes tractography files, bridging the family to standard formats through <code>rvtk</code>.</p>
       </div>
       <div class="card">
-        <div class="head"><img src="toad.png" alt=""><div><div class="role"><span class="swatch" style="background:var(--toad)"></span>Reference data</div><h3><a href="https://tractoverse.github.io/toad/">toad</a></h3></div></div>
+        <div class="head"><img src="toad.png" alt=""><div><div class="role"><span class="swatch" style="background:var(--toad)"></span>Reference data</div><h3><a class="stretched-link" href="https://tractoverse.github.io/toad/" target="_blank" rel="noopener">toad</a></h3></div></div>
         <p>Tractography Open Atlases Data: curated reference atlases and datasets as a companion data package.</p>
       </div>
       <div class="card">
-        <div class="head"><img src="bot.png" alt=""><div><div class="role"><span class="swatch" style="background:var(--bot)"></span>Statistics</div><h3><a href="https://tractoverse.github.io/bot/">bot</a></h3></div></div>
+        <div class="head"><img src="bot.png" alt=""><div><div class="role"><span class="swatch" style="background:var(--bot)"></span>Statistics</div><h3><a class="stretched-link" href="https://tractoverse.github.io/bot/" target="_blank" rel="noopener">bot</a></h3></div></div>
         <p>Bundle Optimal Transport: statistical methods for tractography data.</p>
       </div>
     </div>
